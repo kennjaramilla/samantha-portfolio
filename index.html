@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#C45C7E">
+<title>Samantha Baluyot — People Operations Specialist</title>
+<meta name="description" content="Samantha Baluyot — People Operations Specialist with 5+ years in HR and shared services. Employee lifecycle management, HR operations, data integrity, and process improvement.">
+<meta property="og:title" content="Samantha Baluyot — People Operations Specialist">
+<meta property="og:description" content="People Operations Specialist · 5+ years in HR & shared services · employee lifecycle, compliance, and process improvement.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/avatar.jpg">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --soft:#FCF1F6; --card:#FFFFFF; --cream:#FFF8FB;
+    --ink:#2C2230; --muted:#6E6475; --dim:#9D92A4;
+    --rose:#C45C7E; --rose-d:#A23A60; --rose-soft:#FBE6EE; --line:#EFE2E9;
+    --shadow:0 6px 24px rgba(150,60,95,.08); --shadow-l:0 14px 40px rgba(150,60,95,.14);
+    --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+    --max:1040px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  .grad{background:linear-gradient(120deg,var(--rose),#E08AA6);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:var(--max);margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .logo{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.2px}
+  .logo b{color:var(--rose-d)}
+  .nav-right{display:flex;align-items:center;gap:8px}
+  .nav-links{display:flex;gap:4px;align-items:center}
+  .nav-links a{padding:8px 12px;border-radius:9px;font-size:14px;font-weight:500;color:var(--muted);transition:.15s}
+  .nav-links a:hover,.nav-links a.active{color:var(--rose-d);background:var(--rose-soft)}
+  .nav-cta{background:var(--rose);color:#fff !important;font-weight:600 !important}
+  .nav-cta:hover{background:var(--rose-d) !important}
+  .burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:20px;align-items:center;justify-content:center}
+
+  section{padding:78px 0}
+  .soft{background:var(--soft)}
+  .eyebrow{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--rose-d);margin-bottom:13px}
+  h2.title{font-family:var(--serif);font-size:clamp(27px,4.6vw,38px);font-weight:600;line-height:1.12;letter-spacing:-.3px}
+  .lead{color:var(--muted);font-size:16px;max-width:660px;margin-top:14px}
+
+  /* hero */
+  .hero{padding:64px 0 56px;display:grid;grid-template-columns:1fr .72fr;gap:46px;align-items:center}
+  .hero h1{font-family:var(--serif);font-size:clamp(38px,6.4vw,60px);font-weight:600;line-height:1.04;letter-spacing:-1px}
+  .hero .role{font-size:clamp(15px,2.4vw,18px);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--rose-d);margin-top:12px}
+  .hero .tag{font-family:var(--serif);font-size:19px;font-weight:500;color:var(--ink);margin-top:16px;max-width:520px}
+  .hero p.intro{color:var(--muted);font-size:16px;margin-top:14px;max-width:540px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 19px;border-radius:11px;font-weight:600;font-size:14.5px;transition:.16s;border:1px solid transparent;cursor:pointer}
+  .btn.primary{background:var(--rose);color:#fff}
+  .btn.primary:hover{background:var(--rose-d);transform:translateY(-1px)}
+  .btn.ghost{border-color:var(--line);color:var(--ink);background:#fff}
+  .btn.ghost:hover{border-color:var(--rose);color:var(--rose-d);transform:translateY(-1px)}
+  .chips-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px}
+  .chips-row a{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;font-weight:500}
+  .chips-row a:hover{color:var(--rose-d)}
+  .chips-row svg{width:17px;height:17px;fill:var(--rose)}
+  .photo-wrap{justify-self:center;position:relative}
+  .photo{width:min(300px,74vw);aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 20px 50px rgba(150,60,95,.22)}
+  .photo-wrap::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px dashed var(--rose-soft);z-index:-1}
+
+  .highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;grid-column:1/-1}
+  .hl{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:var(--shadow)}
+  .hl .n{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--rose-d);line-height:1.1}
+  .hl .l{font-size:12.5px;color:var(--muted);margin-top:5px}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .pillar{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+  .pillar .pi{width:46px;height:46px;border-radius:13px;background:var(--rose-soft);color:var(--rose-d);display:flex;align-items:center;justify-content:center;margin-bottom:15px}
+  .pillar svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2}
+  .pillar h3{font-family:var(--serif);font-size:18px;font-weight:600;margin-bottom:8px}
+  .pillar p{font-size:14px;color:var(--muted)}
+
+  .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .skill-cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow)}
+  .skill-cat h4{font-family:var(--sans);font-size:12.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--rose-d);margin-bottom:13px;font-weight:700}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--rose-soft);border:1px solid var(--line);border-radius:9px;padding:7px 12px;font-size:13px;font-weight:500;color:var(--ink)}
+
+  .timeline{margin-top:32px;position:relative;padding-left:24px}
+  .timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--rose),#E7A7BE,transparent)}
+  .job{position:relative;padding:0 0 28px 22px}
+  .job:last-child{padding-bottom:0}
+  .job::before{content:"";position:absolute;left:-24px;top:5px;width:13px;height:13px;border-radius:50%;background:#fff;border:2px solid var(--rose)}
+  .job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;align-items:baseline}
+  .job h3{font-family:var(--serif);font-size:18px;font-weight:600}
+  .job .co{color:var(--rose-d);font-weight:600;font-size:14.5px}
+  .job .when{font-size:13px;color:var(--dim);white-space:nowrap}
+  .job ul{margin:10px 0 0;padding-left:18px}
+  .job li{font-size:14px;color:var(--muted);margin-bottom:5px}
+  .job li::marker{color:var(--rose)}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+  .panel h3{font-family:var(--serif);font-size:18px;font-weight:600;margin-bottom:6px}
+  .panel .sub{color:var(--rose-d);font-weight:600;font-size:14px}
+  .panel .when{font-size:13px;color:var(--dim);margin-top:2px}
+  .panel ul{margin:12px 0 0;padding-left:18px}
+  .panel li{font-size:14px;color:var(--muted);margin-bottom:5px}
+  .panel li::marker{color:var(--rose)}
+  .award{display:flex;gap:12px;align-items:flex-start;margin-top:14px}
+  .award .ic{font-size:20px;flex:none}
+  .award b{display:block;font-size:14.5px}
+  .award span{font-size:13px;color:var(--muted)}
+
+  .contact-card{margin-top:6px;background:linear-gradient(160deg,var(--cream),#FBEAF1);border:1px solid var(--line);border-radius:22px;padding:44px;text-align:center}
+  .contact-card h2{font-family:var(--serif);font-size:clamp(25px,4.4vw,36px);font-weight:600}
+  .contact-card p{color:var(--muted);margin:13px auto 0;max-width:460px}
+  .contact-row{display:flex;flex-wrap:wrap;gap:11px;justify-content:center;margin-top:26px}
+  .btn.wa{background:#25D366;color:#06351A}
+  .btn.wa:hover{filter:brightness(1.05);transform:translateY(-1px)}
+  .loc{margin-top:18px;font-size:13.5px;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--dim);font-size:13px}
+
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:840px){
+    .hero{grid-template-columns:1fr;text-align:center;gap:30px;padding-top:42px}
+    .photo-wrap{order:-1}
+    .cta-row,.chips-row{justify-content:center}
+    .hero .tag,.hero p.intro{margin-left:auto;margin-right:auto}
+    .highlights{grid-template-columns:1fr 1fr}
+    .pillars,.skill-grid,.two{grid-template-columns:1fr}
+    .nav-links{position:fixed;inset:60px 12px auto 12px;flex-direction:column;align-items:stretch;gap:3px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px;box-shadow:var(--shadow-l);display:none}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:12px 14px}
+    .burger{display:flex}
+  }
+  @media(max-width:520px){ section{padding:56px 0} .contact-card{padding:28px} .highlights{grid-template-columns:1fr 1fr} }
+  @media(prefers-reduced-motion:reduce){ .reveal{opacity:1;transform:none;transition:none} html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a href="#top" class="logo">Samantha <b>Baluyot</b></a>
+    <div class="nav-right">
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="Samantha-Baluyot-Resume.pdf" class="nav-cta" target="_blank" rel="noopener">Résumé</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+<header class="wrap hero">
+  <div>
+    <div class="eyebrow">People Operations Specialist</div>
+    <h1>Samantha <span class="grad">Baluyot</span></h1>
+    <div class="role">HR · Shared Services · Employee Experience</div>
+    <p class="tag">Helping people teams run smoothly — accurate, compliant, and genuinely people-first.</p>
+    <p class="intro">Dynamic People Operations Specialist with 5+ years across HR and shared services. I manage the full employee lifecycle — onboarding, movements, documentation, data integrity, and compliance — resolving queries within SLA while driving continuous improvement.</p>
+    <div class="cta-row">
+      <a href="#contact" class="btn primary">Get in touch</a>
+      <a href="Samantha-Baluyot-Resume.pdf" target="_blank" rel="noopener" class="btn ghost">Download résumé ↓</a>
+    </div>
+    <div class="chips-row">
+      <a href="mailto:samantha.baluyot19@gmail.com"><svg viewBox="0 0 16 16"><path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H2a2 2 0 01-2-2zm2-1a1 1 0 00-1 1v.217l7 4.2 7-4.2V4a1 1 0 00-1-1zm13 2.383l-4.708 2.825L15 11.105zm-.034 6.876l-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 002 13h12a1 1 0 00.966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>samantha.baluyot19@gmail.com</a>
+      <a href="tel:+639555962568"><svg viewBox="0 0 16 16"><path d="M3.654.328a1.69 1.69 0 0 1 2.52.158l1.2 1.542c.317.408.43.94.305 1.443l-.527 2.115a.68.68 0 0 0 .178.643l2.116 2.116a.68.68 0 0 0 .643.178l2.115-.527a1.69 1.69 0 0 1 1.443.304l1.542 1.2a1.69 1.69 0 0 1 .158 2.52l-.997.998c-.716.715-1.787 1.03-2.784.68a18 18 0 0 1-6.798-4.41A18 18 0 0 1 .68 6.41C.33 5.412.645 4.34 1.36 3.626z"/></svg>+63 955 596 2568</a>
+      <span style="display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:14px"><svg viewBox="0 0 16 16" style="width:17px;height:17px;fill:var(--rose)"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg>San Juan, Metro Manila</span>
+    </div>
+  </div>
+  <div class="photo-wrap reveal">
+    <img class="photo" src="assets/avatar.jpg" alt="Samantha Baluyot" width="300" height="300">
+  </div>
+  <div class="highlights reveal">
+    <div class="hl"><div class="n">5+ yrs</div><div class="l">HR &amp; shared services</div></div>
+    <div class="hl"><div class="n">3,000–7,000</div><div class="l">Letters per increment cycle</div></div>
+    <div class="hl"><div class="n">Cum Laude</div><div class="l">BA English</div></div>
+    <div class="hl"><div class="n">Elite Circle</div><div class="l">Awardee 2025</div></div>
+  </div>
+</header>
+
+<section id="about" class="soft">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">About</div>
+      <h2 class="title">People-first HR operations, delivered with precision.</h2>
+      <p class="lead">Expert in employee lifecycle management — from onboarding to offboarding — with a sharp focus on data integrity, compliance, and continuous improvement. I deliver quality service under tight deadlines and build strong relationships at every level, from new hires to senior stakeholders.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="pi"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Employee Lifecycle</h3>
+        <p>Onboarding, transfers, promotions, compensation changes, and offboarding — managed end to end, accurately and on time.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pi"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg></div>
+        <h3>HR Operations &amp; Compliance</h3>
+        <p>Data integrity, SOP adherence, SLA management, and strict confidentiality across high-volume HR processes.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pi"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 14l3-3 3 3 5-5"/></svg></div>
+        <h3>Process Improvement</h3>
+        <p>Building trackers, streamlining workflows, and training associates — a Lean Six Sigma mindset applied to everyday HR.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="wrap">
+  <div class="reveal"><div class="eyebrow">Toolkit</div><h2 class="title">Core competencies</h2></div>
+  <div class="skill-grid">
+    <div class="skill-cat reveal"><h4>Employee Lifecycle</h4><div class="chips">
+      <span class="chip">Onboarding</span><span class="chip">Offboarding</span><span class="chip">Transfers &amp; Promotions</span><span class="chip">Compensation Changes</span><span class="chip">Background Checks</span>
+    </div></div>
+    <div class="skill-cat reveal"><h4>HR Documentation</h4><div class="chips">
+      <span class="chip">Offer Letters</span><span class="chip">Movement Letters</span><span class="chip">Employment Certifications</span><span class="chip">Bulk Letter Generation</span>
+    </div></div>
+    <div class="skill-cat reveal"><h4>Data &amp; Compliance</h4><div class="chips">
+      <span class="chip">Data Integrity</span><span class="chip">SOP Compliance</span><span class="chip">Confidentiality</span><span class="chip">HRIS / HR Systems</span>
+    </div></div>
+    <div class="skill-cat reveal"><h4>Process &amp; Quality</h4><div class="chips">
+      <span class="chip">SLA Management</span><span class="chip">Process Trackers</span><span class="chip">Continuous Improvement</span><span class="chip">Lean Six Sigma</span>
+    </div></div>
+    <div class="skill-cat reveal"><h4>Stakeholder &amp; Comms</h4><div class="chips">
+      <span class="chip">Query Resolution</span><span class="chip">Stakeholder Management</span><span class="chip">Cross-functional Liaison</span><span class="chip">Training &amp; Mentoring</span>
+    </div></div>
+    <div class="skill-cat reveal"><h4>Recruitment &amp; Talent</h4><div class="chips">
+      <span class="chip">Sourcing</span><span class="chip">Screening &amp; Interviews</span><span class="chip">Recruitment Assessments</span><span class="chip">Hiring Events</span>
+    </div></div>
+  </div>
+</section>
+
+<section id="experience" class="soft">
+  <div class="wrap">
+    <div class="reveal"><div class="eyebrow">Career</div><h2 class="title">Professional experience</h2></div>
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="top"><h3><span class="co">Jardine Service Center Philippines</span> — People Operations Specialist</h3><span class="when">Sep 2023 — Present</span></div>
+        <ul>
+          <li>Manage end-to-end employee lifecycle activities — onboarding, transfers, offboarding, promotions, role and compensation changes, and other in-employment movements.</li>
+          <li>Draft and issue HR documents (offer, movement, certification, and resignation-acceptance letters), and lead bulk letter generation for the annual salary-increment exercise — 3,000 to 7,000 personalized letters within tight turnarounds.</li>
+          <li>Oversee employee-data collection, entry, and verification in the HR system, ensuring accuracy and compliance with SOPs; build and maintain trackers for full visibility on SLA adherence.</li>
+          <li>Resolve in-scope employee queries within SLA, manage background-check processing, and train new associates — handling confidential entities with strict data confidentiality.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3><span class="co">Strategic Workforce Solutions</span> — HR Contractor Liaison</h3><span class="when">Jul 2023 — Sep 2023</span></div>
+        <ul>
+          <li>Served as the bridge between departments and contract employees, streamlining communication across channels.</li>
+          <li>Resolved timesheet, pay-discrepancy, and HR-support issues while ensuring quality service.</li>
+          <li>Gathered and documented contractor feedback to drive continuous improvement.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3><span class="co">Allegis Global Solutions</span> — MSP Senior Program Coordinator</h3><span class="when">Feb 2022 — May 2023</span></div>
+        <ul>
+          <li>Liaised with management on contingent-worker assignments, amendments, and terminations.</li>
+          <li>Conducted detailed backend-process audits and produced monthly accrual reports on time.</li>
+          <li>Developed tracking systems for client and supplier inquiries, and trained and mentored new Program Coordinators.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3><span class="co">Allegis Global Solutions</span> — MSP Program Coordinator</h3><span class="when">Dec 2020 — Jan 2022</span></div>
+        <ul>
+          <li>Collaborated with hiring managers and suppliers throughout the contract-labor acquisition process.</li>
+          <li>Maintained accurate worker assignments and monitored contract SLA, invoicing, and vendor compliance.</li>
+          <li>Researched and analyzed client and supplier inquiries to deliver timely solutions.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3><span class="co">RR Donnelley</span> — HR Associate (Project-Based)</h3><span class="when">Oct 2019 — Jan 2020</span></div>
+        <ul>
+          <li>Administered candidate exams and coordinated recruitment assessments, endorsing successful candidates to Senior Recruiters.</li>
+          <li>Facilitated onboarding and pre-employment requirements, and tracked new-hire progress.</li>
+          <li>Encoded new-hire data accurately into the HR database.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3><span class="co">Top Asia Management Solutions</span> — Recruitment Assistant</h3><span class="when">Jul 2019 — Sep 2019</span></div>
+        <ul>
+          <li>Sourced and engaged candidates across job portals and ran phone screenings and preliminary interviews for back-office roles.</li>
+          <li>Designed and refined job descriptions to meet organizational needs.</li>
+          <li>Facilitated on-site hiring events and collaborated with hiring managers on talent-acquisition strategies.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="wrap">
+  <div class="reveal"><div class="eyebrow">Background</div><h2 class="title">Education &amp; recognition</h2></div>
+  <div class="two">
+    <div class="panel reveal">
+      <h3>Jose Rizal University</h3>
+      <div class="sub">Bachelor of Arts, Major in English</div>
+      <div class="when">Jun 2015 — Apr 2019</div>
+      <ul>
+        <li>Cum Laude</li>
+        <li>Dean's Lister</li>
+        <li>Academic Scholar</li>
+      </ul>
+    </div>
+    <div class="panel reveal">
+      <h3>Certifications &amp; Awards</h3>
+      <div class="award"><span class="ic">🏅</span><span><b>Lean Six Sigma — Yellow Belt</b><span>Process improvement &amp; operational efficiency</span></span></div>
+      <div class="award"><span class="ic">⭐</span><span><b>Elite Circle Awardee 2025</b><span>Jardine Service Centre — top-performance recognition</span></span></div>
+      <div class="award"><span class="ic">🗣️</span><span><b>Languages</b><span>English · Filipino</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="contact-card reveal">
+    <div class="eyebrow" style="text-align:center">Get in touch</div>
+    <h2>Let's connect.</h2>
+    <p>Open to People Operations and HR roles. Based in San Juan, Metro Manila — happy to discuss how I can support your team.</p>
+    <div class="contact-row">
+      <a href="mailto:samantha.baluyot19@gmail.com" class="btn primary">Email me</a>
+      <a href="https://wa.me/639555962568" target="_blank" rel="noopener" class="btn wa">WhatsApp</a>
+      <a href="tel:+639555962568" class="btn ghost">Call</a>
+    </div>
+    <div class="loc">📍 1B Kalayaan St., Brgy. Tibagan, San Juan City, Metro Manila 1500 · samantha.baluyot19@gmail.com</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> Samantha Baluyot · People Operations Specialist</div>
+</footer>
+
+<script>
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  const burger=document.getElementById("burger"), navLinks=document.getElementById("navLinks");
+  burger.addEventListener("click",()=>navLinks.classList.toggle("open"));
+  navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+  // scroll-spy
+  const map={};
+  document.querySelectorAll('.nav-links a[href^="#"]').forEach(a=>{const id=a.getAttribute("href").slice(1); if(id&&id!=="top") map[id]=a;});
+  const spy=new IntersectionObserver((es)=>es.forEach(e=>{ if(e.isIntersecting){ Object.values(map).forEach(a=>a.classList.remove("active")); const a=map[e.target.id]; if(a) a.classList.add("active"); }}),{rootMargin:"-45% 0px -50% 0px"});
+  ["about","skills","experience","education","contact"].forEach(id=>{const el=document.getElementById(id); if(el) spy.observe(el);});
+</script>
+</body>
+</html>
